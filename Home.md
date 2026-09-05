@@ -7,12 +7,17 @@
 - 저장소: <https://github.com/SosomLab/nexa-clip> · 라이선스: PolyForm Noncommercial 1.0.0
 - 설계 문서·진행 기록은 저장소의 [`docs/`](https://github.com/SosomLab/nexa-clip/tree/main/docs)에 있습니다. 이 위키는 **사용자 안내**입니다.
 
+<img src="https://raw.githubusercontent.com/wiki/SosomLab/nexa-clip/images/main_rich.png" width="560" alt="메인창(리치 보기)">
+
+> 화면은 macOS에서 찍었지만 **세 OS에서 픽셀 단위로 같은 화면**입니다(자체 래스터라이저).
+
 ## 페이지
 
 | 페이지 | 내용 |
 |---|---|
 | [설치](설치) | brew · 직접 받기(winget·Chocolatey는 아직) · 업그레이드 · 서명 경고 · **권한**(macOS 손쉬운 사용 · Linux 포털 승인) · 데이터 위치 |
 | [시작하기](시작하기) | 실행 방법 · 트레이 · 메인창 · 퀵 팝업 · **단축키 기본값과 변경** · 검색 방식 |
+| [설정 항목](설정-항목) | 설정 창 10개 카테고리를 **화면과 함께** 한 장씩 |
 | [동기화 설정](동기화-설정) | 아이디·페어링 암호 · 릴레이 서버(None 포함) · 기기 승인 · 연결 상태 표시 |
 | [릴레이 서버](릴레이-서버) | **`beepd`는 별도로 띄우는 서버**입니다 — `nexa-beep` 프로젝트에서 배포 · 공식 서버 · 직접 운영하기 · 서버 핀 |
 | [같은 네트워크 직결](같은-네트워크-직결) | 서버 없이 같은 Wi‑Fi에서 연결되는 원리와 준비 사항(방화벽 · 가상 머신) |
