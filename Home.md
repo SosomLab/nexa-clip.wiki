@@ -3,7 +3,7 @@
 **Nexa Clip**은 Windows · macOS · Linux에서 **똑같이 생긴 화면**으로 동작하는 클립보드 매니저입니다.
 전부 Rust로 만든 단일 실행 파일이며, 자체 래스터라이저로 그려 Qt·WebView·Electron을 쓰지 않습니다.
 
-- 최신 버전: **v0.1.3**(2026-09-08) · [릴리스](https://github.com/SosomLab/nexa-clip/releases)
+- 최신 버전: **v0.1.5**(2026-09-27) · [릴리스](https://github.com/SosomLab/nexa-clip/releases)
 - 저장소: <https://github.com/SosomLab/nexa-clip> · 라이선스: PolyForm Noncommercial 1.0.0
 - 설계 문서·진행 기록은 저장소의 [`docs/`](https://github.com/SosomLab/nexa-clip/tree/main/docs)에 있습니다. 이 위키는 **사용자 안내**입니다.
 
@@ -15,7 +15,7 @@
 
 | 페이지 | 내용 |
 |---|---|
-| [설치](설치) | brew · 직접 받기 · winget(검수 중) · Chocolatey(아직) · 업그레이드 · 서명 경고 · **권한**(macOS 손쉬운 사용 · Linux 포털 승인) · 데이터 위치 |
+| [설치](설치) | brew · 직접 받기 · winget(최종 검수 중) · Chocolatey(제출 준비) · 업그레이드 · 서명 경고 · **권한**(macOS 손쉬운 사용 · Linux 포털 승인) · 데이터 위치 |
 | [시작하기](시작하기) | 실행 방법 · 트레이 · 메인창 · 퀵 팝업 · **붙여넣기 스택(순차·줄바꿈·평문)** · **단축키 기본값과 변경(전역 + 창 안)** · 검색 방식 |
 | [설정 항목](설정-항목) | 설정 창 10개 카테고리를 **화면과 함께** 한 장씩 |
 | [동기화 설정](동기화-설정) | 아이디·페어링 암호 · 릴레이 서버(None 포함) · 기기 승인 · 연결 상태 표시 |
